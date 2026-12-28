@@ -11,15 +11,15 @@ def main():
 
     print("Input data : ",Data)
 
-    FData = list(filter(CheckEven, Data))
+    FData = list(filter(CheckEven, Data))  #CheckEven() is not written cause () means call but here we are not calling it just telling it to go to that function
 
     print("Data after filter : ",FData)
 
     MData = list(map(Increment, FData))
 
-    print("Data after map : ",MData)
+    print("Data after map : ",MData)   #3,5,7
 
-    RData = reduce(Addition,MData)
+    RData = reduce(Addition, MData)     # 0+3 ,3+5 , 8+7=15, --> code works like this 
 
     print("Data after reduce :",RData)
 
